@@ -4,4 +4,17 @@
     <string name="name_prompt">Enter your name:</string>
     <string name="name">Name</string>
     <string name="submit">Submit</string>
+    <string name="next">Next</string>
+    <string name="check">Check</string>
+    <string name="greeting">Hello %1$s</string>
+    <string name="questionImage">Question Image</string>
+    <string name="defaultQuestion">Evaluate the integral of the function:</string>
+    <string name="option1">Option 1</string>
+    <string name="option2">Option 2</string>
+    <string name="option3">Option 3</string>
+    <string name="option4">Option 4</string>
+    <string name="result">Result</string>
+    <string name="congrats">Congratulations!</string>
+    <string name="score">You scored %d out of %d!</string>
+    <string name="finish">Finish</string>
 </resources>
